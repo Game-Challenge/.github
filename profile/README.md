@@ -30,7 +30,7 @@
 
 ## AI实践与资料
 
-[llama.cpp](https://github.com/Game-Challenge/llama.cpp) · [privateGPT](https://github.com/Game-Challenge/privateGPT) · [DALLE2-pytorch](https://github.com/Game-Challenge/DALLE2-pytorch) · [awesome-aigc](https://github.com/Game-Challenge/awesome-aigc) · [awesome-pretrained-chinese-nlp-models](https://github.com/Game-Challenge/awesome-pretrained-chinese-nlp-models) · [openai-gpt-dev-notes-for-cn-developer](https://github.com/Game-Challenge/openai-gpt-dev-notes-for-cn-developer)
+[llama.cpp](https://github.com/Game-Challenge/llama.cpp) · [privateGPT](https://github.com/Game-Challenge/privateGPT) · [DALLE2-pytorch](https://github.com/Game-Challenge/DALLE2-pytorch) · [CollectAIRelated/awesome-aigc](https://github.com/CollectAIRelated/awesome-aigc) · [CollectAIRelated/awesome-pretrained-chinese-nlp-models](https://github.com/CollectAIRelated/awesome-pretrained-chinese-nlp-models) · [CollectAIRelated/openai-gpt-dev-notes-for-cn-developer](https://github.com/CollectAIRelated/openai-gpt-dev-notes-for-cn-developer)
 
 ## 设计与调试
 
