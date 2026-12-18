@@ -18,7 +18,7 @@
 
 ## 图形学习与渲染
 
-[LearnOpenGL-CN](https://github.com/Game-Challenge/LearnOpenGL-CN) · [code（Scratchapixel）](https://github.com/Game-Challenge/code) · [Vulkan-Hpp](https://github.com/Game-Challenge/Vulkan-Hpp) · [VisibilityBuffer](https://github.com/Game-Challenge/VisibilityBuffer) · [openmoonray](https://github.com/Game-Challenge/openmoonray) · [glm](https://github.com/Game-Challenge/glm) · [ufbx](https://github.com/Game-Challenge/ufbx) · [astc-encoder](https://github.com/Game-Challenge/astc-encoder)
+[LearnOpenGL-CN](https://github.com/Game-Challenge/LearnOpenGL-CN) · [Scratchapixel 图形学源码](https://github.com/Game-Challenge/scratchapixel-code) · [Vulkan-Hpp](https://github.com/Game-Challenge/Vulkan-Hpp) · [VisibilityBuffer](https://github.com/Game-Challenge/VisibilityBuffer) · [openmoonray](https://github.com/Game-Challenge/openmoonray) · [glm](https://github.com/Game-Challenge/glm) · [ufbx](https://github.com/Game-Challenge/ufbx) · [astc-encoder](https://github.com/Game-Challenge/astc-encoder)
 
 ## 编辑器与运行时
 
