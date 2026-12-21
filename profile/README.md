@@ -1,4 +1,4 @@
-# 游戏开发与跨领域实践
+# 游戏开发实验与跨领域示例
 
 从游戏引擎、图形和物理出发，按任务查找 .NET、AI 和开发工具示例。
 
@@ -6,36 +6,44 @@
 
 ## 引擎源码
 
-[Hazel（游戏引擎）](https://github.com/Game-Challenge/Hazel) · [ogre](https://github.com/Game-Challenge/ogre) · [DiligentEngine](https://github.com/Game-Challenge/DiligentEngine) · [WickedEngine](https://github.com/Game-Challenge/WickedEngine) · [MeowEngine](https://github.com/Game-Challenge/MeowEngine)
+[Hazel（游戏引擎）](https://github.com/AboutGameEngine/Hazel) · [AboutGameEngine/ogre](https://github.com/AboutGameEngine/ogre) · [AboutComputerGraphics/DiligentEngine](https://github.com/AboutComputerGraphics/DiligentEngine) · [AboutGameEngine/WickedEngine](https://github.com/AboutGameEngine/WickedEngine) · [AboutGameEngine/MeowEngine](https://github.com/AboutGameEngine/MeowEngine)
 
 ## 物理模拟
 
-[box2d](https://github.com/Game-Challenge/box2d) · [Chipmunk2D](https://github.com/Game-Challenge/Chipmunk2D) · [qu3e](https://github.com/Game-Challenge/qu3e) · [VolatilePhysics](https://github.com/Game-Challenge/VolatilePhysics)
+[AboutGamePhysics/box2d](https://github.com/AboutGamePhysics/box2d) · [AboutGamePhysics/Chipmunk2D](https://github.com/AboutGamePhysics/Chipmunk2D) · [AboutGamePhysics/qu3e](https://github.com/AboutGamePhysics/qu3e) · [AboutGamePhysics/VolatilePhysics](https://github.com/AboutGamePhysics/VolatilePhysics)
 
 ## 生成与资源加载
 
-[WaveFunctionCollapse](https://github.com/Game-Challenge/WaveFunctionCollapse) · [bevy_asset_loader](https://github.com/Game-Challenge/bevy_asset_loader) · [bevy_common_assets](https://github.com/Game-Challenge/bevy_common_assets) · [bevy_motion_matching](https://github.com/Game-Challenge/bevy_motion_matching)
+[WaveFunctionCollapse](https://github.com/Game-Challenge/WaveFunctionCollapse) · [AboutGameEngine/bevy_asset_loader](https://github.com/AboutGameEngine/bevy_asset_loader) · [AboutGameEngine/bevy_common_assets](https://github.com/AboutGameEngine/bevy_common_assets) · [AboutGameEngine/bevy_motion_matching](https://github.com/AboutGameEngine/bevy_motion_matching)
 
 ## 图形学习与渲染
 
-[LearnOpenGL-CN](https://github.com/Game-Challenge/LearnOpenGL-CN) · [Scratchapixel 图形学源码](https://github.com/Game-Challenge/scratchapixel-code) · [Vulkan-Hpp](https://github.com/Game-Challenge/Vulkan-Hpp) · [VisibilityBuffer](https://github.com/Game-Challenge/VisibilityBuffer) · [openmoonray](https://github.com/Game-Challenge/openmoonray) · [glm](https://github.com/Game-Challenge/glm) · [ufbx](https://github.com/Game-Challenge/ufbx) · [astc-encoder](https://github.com/Game-Challenge/astc-encoder)
+[AboutComputerGraphics/LearnOpenGL-CN](https://github.com/AboutComputerGraphics/LearnOpenGL-CN) · [Scratchapixel 图形学源码](https://github.com/AboutComputerGraphics/scratchapixel-code) · [AboutComputerGraphics/Vulkan-Hpp](https://github.com/AboutComputerGraphics/Vulkan-Hpp) · [AboutComputerGraphics/VisibilityBuffer](https://github.com/AboutComputerGraphics/VisibilityBuffer) · [openmoonray](https://github.com/Game-Challenge/openmoonray) · [AboutComputerGraphics/glm](https://github.com/AboutComputerGraphics/glm) · [ufbx](https://github.com/Game-Challenge/ufbx) · [AboutComputerGraphics/astc-encoder](https://github.com/AboutComputerGraphics/astc-encoder)
 
 ## 编辑器与运行时
 
-[TinyDialogueEditor](https://github.com/Game-Challenge/TinyDialogueEditor) · [Unity-Development-Toolkit](https://github.com/Game-Challenge/Unity-Development-Toolkit) · [Unity-Streamed-Object](https://github.com/Game-Challenge/Unity-Streamed-Object) · [UnityOctree](https://github.com/Game-Challenge/UnityOctree) · [UnityOculusAndroidVRBrowser](https://github.com/Game-Challenge/UnityOculusAndroidVRBrowser)
+[AboutUnityFramework/TinyDialogueEditor](https://github.com/AboutUnityFramework/TinyDialogueEditor) · [Unity-Development-Toolkit](https://github.com/Game-Challenge/Unity-Development-Toolkit) · [AboutUnityAssetManagement/Unity-Streamed-Object](https://github.com/AboutUnityAssetManagement/Unity-Streamed-Object) · [UnityOctree](https://github.com/Game-Challenge/UnityOctree) · [UnityOculusAndroidVRBrowser](https://github.com/Game-Challenge/UnityOculusAndroidVRBrowser)
 
 ## .NET工具与组件
 
-[CSharpRepl](https://github.com/Game-Challenge/CSharpRepl) · [Meziantou.Analyzer](https://github.com/Game-Challenge/Meziantou.Analyzer) · [Benchmark-Tutorial](https://github.com/Game-Challenge/Benchmark-Tutorial) · [ExcelDataReader](https://github.com/Game-Challenge/ExcelDataReader) · [NAudio](https://github.com/Game-Challenge/NAudio) · [NAudio.WaveFormRenderer](https://github.com/Game-Challenge/NAudio.WaveFormRenderer) · [confluent-kafka-dotnet](https://github.com/Game-Challenge/confluent-kafka-dotnet)
+[AbooutCSharp/CSharpRepl](https://github.com/AbooutCSharp/CSharpRepl) · [AbooutCSharp/Meziantou.Analyzer](https://github.com/AbooutCSharp/Meziantou.Analyzer) · [Benchmark-Tutorial](https://github.com/Game-Challenge/Benchmark-Tutorial) · [AbooutCSharp/ExcelDataReader](https://github.com/AbooutCSharp/ExcelDataReader) · [AbooutCSharp/NAudio](https://github.com/AbooutCSharp/NAudio) · [AbooutCSharp/NAudio.WaveFormRenderer](https://github.com/AbooutCSharp/NAudio.WaveFormRenderer) · [confluent-kafka-dotnet](https://github.com/Game-Challenge/confluent-kafka-dotnet)
 
 ## AI实践与资料
 
-[llama.cpp](https://github.com/Game-Challenge/llama.cpp) · [privateGPT](https://github.com/Game-Challenge/privateGPT) · [DALLE2-pytorch](https://github.com/Game-Challenge/DALLE2-pytorch) · [CollectAIRelated/awesome-aigc](https://github.com/CollectAIRelated/awesome-aigc) · [CollectAIRelated/awesome-pretrained-chinese-nlp-models](https://github.com/CollectAIRelated/awesome-pretrained-chinese-nlp-models) · [CollectAIRelated/openai-gpt-dev-notes-for-cn-developer](https://github.com/CollectAIRelated/openai-gpt-dev-notes-for-cn-developer)
+[AboutAIModels/llama.cpp](https://github.com/AboutAIModels/llama.cpp) · [CollectAIRelated/privateGPT](https://github.com/CollectAIRelated/privateGPT) · [AboutAIModels/DALLE2-pytorch](https://github.com/AboutAIModels/DALLE2-pytorch) · [AboutDeveloperResources/awesome-aigc](https://github.com/AboutDeveloperResources/awesome-aigc) · [AboutDeveloperResources/awesome-pretrained-chinese-nlp-models](https://github.com/AboutDeveloperResources/awesome-pretrained-chinese-nlp-models) · [CollectAIRelated/openai-gpt-dev-notes-for-cn-developer](https://github.com/CollectAIRelated/openai-gpt-dev-notes-for-cn-developer)
 
 ## 设计与调试
 
-[FreeCAD](https://github.com/Game-Challenge/FreeCAD) · [FileConverter](https://github.com/Game-Challenge/FileConverter) · [xCrash](https://github.com/Game-Challenge/xCrash) · [Android-Debug-Database](https://github.com/Game-Challenge/Android-Debug-Database) · [PixelArtTool](https://github.com/Game-Challenge/PixelArtTool)
+[AboutToy/FreeCAD](https://github.com/AboutToy/FreeCAD) · [FileConverter](https://github.com/Game-Challenge/FileConverter) · [AboutSDK/xCrash](https://github.com/AboutSDK/xCrash) · [AboutSDK/Android-Debug-Database](https://github.com/AboutSDK/Android-Debug-Database) · [AboutToy/PixelArtTool](https://github.com/AboutToy/PixelArtTool)
 
 ## 相关方向
 
-[游戏引擎与跨引擎开发](https://github.com/AboutGame) · [C# 与 .NET](https://github.com/AbooutCSharp) · [AI 模型与应用](https://github.com/CollectAIRelated) · [桌面工具与创客项目](https://github.com/AboutToy) · [虚拟现实与 WebXR](https://github.com/AboutVR)
+[跨引擎游戏开发与完整作品](https://github.com/AboutGame) · [C# 与 .NET](https://github.com/AbooutCSharp) · [AI 模型与应用](https://github.com/CollectAIRelated) · [桌面工具与创客项目](https://github.com/AboutToy) · [虚拟现实与 WebXR](https://github.com/AboutVR)
+
+## 相关项目
+
+[AboutDeveloperResources/awesome-aws](https://github.com/AboutDeveloperResources/awesome-aws) · [AboutDeveloperResources/awesome-game-security](https://github.com/AboutDeveloperResources/awesome-game-security) · [AboutDeveloperResources/awesome-mojo](https://github.com/AboutDeveloperResources/awesome-mojo)
+
+## 相关专题
+
+[游戏引擎与配套工程](https://github.com/AboutGameEngine) · [图形学与渲染器](https://github.com/AboutComputerGraphics) · [通用音视频工具](https://github.com/AboutMediaTools) · [跨引擎物理](https://github.com/AboutGamePhysics)
