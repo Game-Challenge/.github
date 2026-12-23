@@ -1,8 +1,18 @@
-# 游戏开发实验与跨领域示例
+# 游戏开发实验室
 
-从游戏引擎、图形和物理出发，按任务查找 .NET、AI 和开发工具示例。
+游戏玩法原型、寻路、程序化生成与同步实验。完整作品、引擎和物理实现见对应专题，历史收藏保留原址。
 
-[查看全部公开仓库](https://github.com/orgs/Game-Challenge/repositories) · 以下为精选项目，跨组织项目标明来源。
+[浏览本组织公开仓库](https://github.com/orgs/Game-Challenge/repositories)
+
+## 从实验开始
+
+- 玩法原型　[Archie-B-Pixel](https://github.com/Game-Challenge/Archie-B-Pixel) · [demo-battle-io](https://github.com/Game-Challenge/demo-battle-io) · [RailShooter](https://github.com/Game-Challenge/RailShooter)
+- 寻路与可见性　[A-Star-Pathfinding-for-Platformers](https://github.com/Game-Challenge/A-Star-Pathfinding-for-Platformers) · [NavMesh](https://github.com/Game-Challenge/NavMesh) · [Pathfinder](https://github.com/Game-Challenge/Pathfinder) · [VariableView](https://github.com/Game-Challenge/VariableView)
+- 生成与同步　[WaveFunctionCollapse](https://github.com/Game-Challenge/WaveFunctionCollapse) · [LittleBee](https://github.com/Game-Challenge/LittleBee)
+
+## 继续查找
+
+[完整作品](https://github.com/AboutGame) · [游戏引擎](https://github.com/AboutGameEngine) · [物理](https://github.com/AboutGamePhysics) · [模组](https://github.com/AboutGameModding)
 
 ## 引擎源码
 
@@ -38,7 +48,7 @@
 
 ## 相关方向
 
-[跨引擎游戏开发与完整作品](https://github.com/AboutGame) · [C# 与 .NET](https://github.com/AbooutCSharp) · [AI 模型与应用](https://github.com/CollectAIRelated) · [桌面工具与创客项目](https://github.com/AboutToy) · [虚拟现实与 WebXR](https://github.com/AboutVR)
+[跨引擎游戏开发与完整作品](https://github.com/AboutGame) · [C# 与 .NET](https://github.com/AbooutCSharp) · [AI 应用与集成](https://github.com/CollectAIRelated) · [桌面工具与创客项目](https://github.com/AboutToy) · [虚拟现实与 WebXR](https://github.com/AboutVR)
 
 ## 相关项目
 
