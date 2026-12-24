@@ -30,6 +30,8 @@
 
 ## 其他技术收藏
 
+- [Polars 数据处理](https://github.com/Game-Challenge/polars) · [Zephyr 嵌入式实时操作系统](https://github.com/Game-Challenge/zephyr)
+
 - [知识图谱数据](https://github.com/Game-Challenge/KnowledgeGraphData) · [OCR 训练数据](https://github.com/AboutAIModels/langdata) · [中文转换](https://github.com/Game-Challenge/OpenCC)
 - [表情速查](https://github.com/Game-Challenge/emoji-cheat-sheet) · [时区处理](https://github.com/Game-Challenge/spacetime) · [MAUI 表单](https://github.com/Game-Challenge/maui-data-form) · [性能测试](https://github.com/Game-Challenge/Benchmark-Tutorial)
 
