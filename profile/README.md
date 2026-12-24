@@ -20,7 +20,7 @@
 
 ## 其他技术收藏
 
-- [知识图谱数据](https://github.com/Game-Challenge/KnowledgeGraphData) · [OCR 训练数据](https://github.com/Game-Challenge/langdata) · [中文转换](https://github.com/Game-Challenge/OpenCC)
+- [知识图谱数据](https://github.com/Game-Challenge/KnowledgeGraphData) · [OCR 训练数据](https://github.com/AboutAIModels/langdata) · [中文转换](https://github.com/Game-Challenge/OpenCC)
 - [表情速查](https://github.com/Game-Challenge/emoji-cheat-sheet) · [时区处理](https://github.com/Game-Challenge/spacetime) · [MAUI 表单](https://github.com/Game-Challenge/maui-data-form) · [性能测试](https://github.com/Game-Challenge/Benchmark-Tutorial)
 
 [浏览全部仓库](https://github.com/orgs/Game-Challenge/repositories) · [跨引擎物理](https://github.com/AboutGamePhysics) · [游戏模组](https://github.com/AboutGameModding) · [图形学与渲染](https://github.com/AboutComputerGraphics) · [Unity 目录](https://github.com/AboutUnity)
