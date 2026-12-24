@@ -13,6 +13,8 @@
 
 ## 引擎和开发工具
 
+- [AssetStudio](https://github.com/AboutUnityAssetManagement/AssetStudio) 的 [zhangjiequan 扩展分支](https://github.com/AboutUnityAssetManagement/AssetStudio/tree/variants/zhangjiequan)支持 Unity 2022.3 资源解析。
+
 - Unity 运行时见 [mono](https://github.com/AboutUnity/mono)，检视面板扩展见 [NaughtyAttributes](https://github.com/AboutUnityEditor/NaughtyAttributes) 的 upm 分支。
 
 
