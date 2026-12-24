@@ -13,6 +13,8 @@
 
 ## 引擎和开发工具
 
+- [Legends-Of-Heroes](https://github.com/AboutUnityFramework/Legends-Of-Heroes) 提供 ET7.2+、ET8.1 和 ET10 版本线。
+
 - 引擎与脚本　[3DEngine](https://github.com/Game-Challenge/3DEngine) · [MiniScript](https://github.com/Game-Challenge/miniscript) · [RmlUi](https://github.com/Game-Challenge/RmlUi)
 - 渲染与资产　[Lumen](https://github.com/Game-Challenge/Lumen) · [ufbx](https://github.com/Game-Challenge/ufbx) · [Ryzom 图形素材](https://github.com/Game-Challenge/ryzomcore_graphics)
 - Unity 示例　[开发工具包](https://github.com/Game-Challenge/Unity-Development-Toolkit) · [VR 浏览器](https://github.com/Game-Challenge/UnityOculusAndroidVRBrowser)
