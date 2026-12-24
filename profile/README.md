@@ -13,6 +13,9 @@
 
 ## 引擎和开发工具
 
+- 物理模拟见 [Box2DSharp](https://github.com/AboutGamePhysics/Box2DSharp)，数字电路实验见 [Digital-Logic-Sim](https://github.com/AboutToy/Digital-Logic-Sim)，Windows 输入监听见 [event-hook](https://github.com/AbooutCSharp/event-hook)，Unity 材质面板见 [LWGUI](https://github.com/AboutUnityShader/LWGUI)。
+
+
 - [Legends-Of-Heroes](https://github.com/AboutUnityFramework/Legends-Of-Heroes) 提供 ET7.2+、ET8.1 和 ET10 版本线。
 
 - 引擎与脚本　[3DEngine](https://github.com/Game-Challenge/3DEngine) · [MiniScript](https://github.com/Game-Challenge/miniscript) · [RmlUi](https://github.com/Game-Challenge/RmlUi)
