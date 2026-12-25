@@ -13,6 +13,9 @@
 
 ## 引擎和开发工具
 
+- [Path of Building](https://github.com/Game-Challenge/PathOfBuilding) 用于规划《流放之路》角色构筑、比较装备与技能。
+- [IllusionFixes](https://github.com/AboutGameModding/IllusionFixes) 的模组兼容修复由 AboutGameModding 收录。
+
 - [AssetStudio](https://github.com/AboutUnityAssetManagement/AssetStudio) 的 [zhangjiequan 扩展分支](https://github.com/AboutUnityAssetManagement/AssetStudio/tree/variants/zhangjiequan)支持 Unity 2022.3 资源解析。
 
 - Unity 运行时见 [mono](https://github.com/AboutUnity/mono)，检视面板扩展见 [NaughtyAttributes](https://github.com/AboutUnityEditor/NaughtyAttributes) 的 upm 分支。
